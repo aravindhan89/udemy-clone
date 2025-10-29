@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Udemy Clone — Course Module</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">udemy<span class="dot">.</span></a>
+      <nav class="nav">
+        <a href="#" class="nav-link">Categories</a>
+        <a href="#" class="nav-link">My Learning</a>
+        <a href="#" class="nav-link">Teach</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-btn" aria-label="Search">🔍</button>
+        <button class="signin-btn">Sign In</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <!-- Left column: course hero + curriculum -->
+    <section class="left-col">
+      <div class="course-hero card">
+        <div class="hero-left">
+          <h1 class="course-title">Modern JavaScript: From Zero to Pro</h1>
+          <p class="course-sub">Build real-world projects, learn ES6+, asynchronous JS, and modern tooling.</p>
+          <div class="meta-row">
+            <div class="rating">★ 4.8 • 38,421 ratings</div>
+            <div class="students">• 120,345 students</div>
+          </div>
+          <div class="cta-row">
+            <div>
+              <span class="price">₹499</span>
+              <span class="old-price">₹3,999</span>
+            </div>
+            <div class="cta-buttons">
+              <button class="enroll-btn">Add to cart</button>
+              <button class="preview-btn">Preview free lesson</button>
+            </div>
+          </div>
+          <ul class="course-bullets">
+            <li>40 hours on-demand video</li>
+            <li>12 downloadable resources</li>
+            <li>Certificate of completion</li>
+          </ul>
+        </div>
+        <div class="hero-right">
+          <div class="video-thumb" aria-hidden="true">
+            <!-- simple poster with play -->
+            <img src="https://picsum.photos/400/240?blur=2" alt="Course preview thumbnail" />
+            <button class="play-large" aria-label="Play preview">▶</button>
+          </div>
+          <div class="instructor-mini">
+            <img src="https://i.pravatar.cc/60?img=12" alt="Instructor" class="instr-avatar">
+            <div>
+              <div class="instr-name">By Arjun Kumar</div>
+              <div class="instr-role">Senior Frontend Engineer</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Curriculum module -->
+      <div class="card curriculum">
+        <h2 class="section-title">1. Module: JavaScript Fundamentals</h2>
+        <p class="section-sub">7 sections • 15 lectures • 3h 20m</p>
+
+        <ul class="lessons-list">
+          <li class="lesson">
+            <button class="lesson-toggle" aria-expanded="true" aria-controls="section1">▾ Introduction & Setup</button>
+            <ul id="section1" class="lesson-items">
+              <li class="lesson-item">
+                <button class="lesson-play">▶</button>
+                <div class="lesson-meta">
+                  <div class="lesson-title">Welcome & course overview</div>
+                  <div class="lesson-time">2:30</div>
+                </div>
+              </li>
+              <li class="lesson-item">
+                <button class="lesson-play">▶</button>
+                <div class="lesson-meta">
+                  <div class="lesson-title">Dev tools & environment</div>
+                  <div class="lesson-time">6:45</div>
+                </div>
+              </li>
+              <li class="lesson-item locked">
+                <span class="lock">🔒</span>
+                <div class="lesson-meta">
+                  <div class="lesson-title">Install Node & npm</div>
+                  <div class="lesson-time">8:12</div>
+                </div>
+              </li>
+            </ul>
+          </li>
+
+          <li class="lesson">
+            <button class="lesson-toggle" aria-expanded="false" aria-controls="section2">▸ Variables & Types</button>
+            <ul id="section2" class="lesson-items collapsed">
+              <li class="lesson-item">
+                <button class="lesson-play">▶</button>
+                <div class="lesson-meta">
+                  <div class="lesson-title">var / let / const</div>
+                  <div class="lesson-time">10:01</div>
+                </div>
+              </li>
+              <li class="lesson-item">
+                <button class="lesson-play">▶</button>
+                <div class="lesson-meta">
+                  <div class="lesson-title">Primitives & coercion</div>
+                  <div class="lesson-time">9:20</div>
+                </div>
+              </li>
+            </ul>
+          </li>
+
+          <li class="lesson">
+            <button class="lesson-toggle" aria-expanded="false" aria-controls="section3">▸ Functions & Scope</button>
+            <ul id="section3" class="lesson-items collapsed">
+              <li class="lesson-item">
+                <button class="lesson-play">▶</button>
+                <div class="lesson-meta">
+                  <div class="lesson-title">Function declarations & expressions</div>
+                  <div class="lesson-time">14:05</div>
+                </div>
+              </li>
+              <li class="lesson-item">
+                <button class="lesson-play">▶</button>
+                <div class="lesson-meta">
+                  <div class="lesson-title">Closures explained</div>
+                  <div class="lesson-time">12:10</div>
+                </div>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Right column: instructor, syllabus summary, reviews -->
+    <aside class="right-col">
+      <div class="card instructor-card">
+        <img src="https://i.pravatar.cc/300?img=12" alt="Instructor large" class="instr-large">
+        <h3>Arjun Kumar</h3>
+        <p class="instr-tag">Senior Frontend Engineer • 10+ years</p>
+        <p class="instr-bio">I build production web apps and teach practical JavaScript with a project-first approach.</p>
+        <div class="instr-stats">
+          <div><strong>4.8</strong><br><small>rating</small></div>
+          <div><strong>120k</strong><br><small>students</small></div>
+          <div><strong>18</strong><br><small>courses</small></div>
+        </div>
+        <button class="follow-btn">Follow</button>
+      </div>
+
+      <div class="card sticky-box">
+        <h4 class="small-title">What you'll get</h4>
+        <ul class="feature-list">
+          <li>Hands-on projects</li>
+          <li>Downloadable resources</li>
+          <li>Certificate</li>
+          <li>Lifetime access</li>
+        </ul>
+        <div class="price-row">
+          <div><span class="price">₹499</span></div>
+          <button class="buy-btn">Buy now</button>
+        </div>
+      </div>
+
+      <div class="card reviews">
+        <h4 class="small-title">Recent reviews</h4>
+        <div class="review">
+          <strong>Priya</strong>
+          <div class="rev-text">Great course, clear explanations.</div>
+        </div>
+        <div class="review">
+          <strong>Ravi</strong>
+          <div class="rev-text">Loved the projects — very practical.</div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2025 Udemy Clone — demo</div>
+      <div class="footer-links">
+        <a href="#">Help</a>
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Small JS to toggle sections (purely progressive enhancement)
+    document.querySelectorAll('.lesson-toggle').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const id = btn.getAttribute('aria-controls');
+        const list = document.getElementById(id);
+        const expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!expanded));
+        list.classList.toggle('collapsed', expanded);
+        // update arrow
+        btn.textContent = (expanded ? '▸ ' : '▾ ') + btn.textContent.replace(/^▸ |^▾ /, '');
+      });
+    });
+  </script>
+</body>
+</html>
